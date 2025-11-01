@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoteKeeperApp</string>
+    <string name="add_note">Add Note</string>
+    <string name="title_hint">Title</string>
+    <string name="content_hint">Content</string>
+    <string name="save_button">Save</string>
+    <string name="note_title">Note Title</string>
+    <string name="note_content">Note Content</string>
+</resources>
